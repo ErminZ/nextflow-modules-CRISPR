@@ -1,0 +1,23 @@
+reports:
+  "multiqc_report.html":
+    display: "MultiQC HTML report"
+  "*fastqc.html":
+    display: "FastQC HTML report"
+  "ICE-Report.html":
+    display: "ICE HTML report"
+  "*ICE_results*.xlsx":
+    display: "ICE result table"
+  "*.ANALYSIS.txt":
+    display: "Sample sheet"
+  "*.ANALYSIS.tsv":
+    display: "Sample sheet"
+  "Alleles_frequency.All.triplet.csv":
+    display: "Alleles Frequency"
+  "CRISPResso_Summary.csv":
+    display: "Editing Summary"
+  "CRISPRessoAggregate_on_AllSamples.html":
+    display: "CRISPResso Report (Not working yet)"
+  "GuideDesignReport.html":
+    display: "gRNA guide design report"
+  "guide_design_output.zip":
+    display: "Deisgn output compressed file"
