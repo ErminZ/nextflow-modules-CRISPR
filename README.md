@@ -50,20 +50,16 @@ nextflow nextflow-modules/Pipelines/[pipelineName]/[pipelineName].nf \
 
 ### Modules
 
-- [**QC Modules**](Doc/QCModules.md)
+- [**Mapping Modules**](Doc/MappingModules.md)
 
 
 ### Pipelines
 
 - [**Nanopore Base Calling Pipeline**](Doc/NanoporeBasecalling_Pipeline.md)
-- [**Bulk Repertoire Seq Pipeline**](Doc/BulkRepertoireSeq_Pipeline.md)
-- [**Nanopore SV Calling Pipeline**](Doc/NanoporeSVcalling_Pipeline.md)
-- [**Amplicon Variant Calling Pipeline**](Doc/AmpliconVariantCalling_Pipeline.md)
+- [**Structural Variant Calling**](Doc/NanoporeSVcalling_Pipeline.md) 
+- [**Pacbio SV Calling**](Doc/PacbioSVcalling_Pipeline.md)
+- [**SV Quantification Pipeline**](Doc/NanoporeSVQuant_Pipeline.md)
+- [**Long Read Single-cell Pipeline**](Doc/NanoporeSingleCell_Pipeline.md)
 
-### Testing
-- [**Testiing EC2 mechine**](Doc/EC2_Testing.md)
-
-### AWS Batch Job Queue
-- [**Guideline of Choosing Different AWS Job Queues**](Doc/GuidelineofJobQueues.md)
 
 
